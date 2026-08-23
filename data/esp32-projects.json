@@ -1,0 +1,14 @@
+[
+  {
+    "id": "a1b2c3",
+    "name": "Monitor Suhu & Kelembapan ESP32",
+    "description": "Alat pemantau suhu dan kelembapan ruangan berbasis ESP32 dan sensor DHT22, data dikirim ke dashboard web secara real-time.",
+    "howItWorks": "ESP32 membaca sensor DHT22 setiap 5 detik, lalu mengirim data via WiFi ke endpoint HTTP yang menampilkan grafik pada dashboard.",
+    "components": ["ESP32", "DHT22", "OLED 0.96\"", "Kabel jumper"],
+    "thumbnail": "https://placehold.co/600x400?text=Monitor+Suhu",
+    "gallery": ["https://placehold.co/600x400?text=Monitor+Suhu"],
+    "inoUrl": "",
+    "binUrl": "",
+    "createdAt": "2026-01-10T00:00:00.000Z"
+  }
+]

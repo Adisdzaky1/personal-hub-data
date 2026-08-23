@@ -1,0 +1,12 @@
+[
+  {
+    "id": "g7h8i9",
+    "title": "Memulai Proyek ESP32 Pertama",
+    "date": "2026-02-01",
+    "category": "Tutorial",
+    "summary": "Langkah-langkah dasar menyiapkan board ESP32 dan Arduino IDE untuk proyek pertama.",
+    "content": "## Persiapan\n\nSebelum mulai, siapkan board ESP32, kabel USB, dan Arduino IDE.\n\n## Instalasi\n\nTambahkan board manager URL ESP32 di Arduino IDE, lalu instal package esp32.\n\n```cpp\nvoid setup() {\n  Serial.begin(115200);\n}\n\nvoid loop() {\n  Serial.println(\"Halo ESP32\");\n  delay(1000);\n}\n```",
+    "thumbnail": "https://placehold.co/600x340?text=ESP32+Pertama",
+    "createdAt": "2026-02-01T00:00:00.000Z"
+  }
+]
